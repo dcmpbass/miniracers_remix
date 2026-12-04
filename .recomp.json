@@ -1,0 +1,10 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Mini Racers (prototype)",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "miniracers_remix",
+  "toolchain": "splat",
+  "notes": "Matching progress is 33.83% bytes · 684/936 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
